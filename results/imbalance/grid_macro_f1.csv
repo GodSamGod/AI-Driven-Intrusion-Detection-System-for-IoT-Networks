@@ -1,0 +1,4 @@
+model,No balancing,Class weighting,Under-sampling only,Under-sampling + SMOTE
+LogisticRegression,0.8511,0.7186,0.7928,0.6594
+RandomForest,0.9869,0.9878,0.9876,0.9852
+XGBoost,0.9586,0.9948,0.9859,0.9813

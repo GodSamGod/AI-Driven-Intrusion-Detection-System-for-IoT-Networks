@@ -1,0 +1,4 @@
+model,accuracy,balanced_accuracy,macro_f1,weighted_f1
+RandomForest,0.9999,0.9348,0.9617,0.9999
+XGBoost,0.9998,0.9547,0.9553,0.9998
+LogisticRegression,0.9405,0.9232,0.805,0.9406

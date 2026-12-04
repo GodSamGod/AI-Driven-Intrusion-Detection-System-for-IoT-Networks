@@ -1,0 +1,4 @@
+model,imbalance_handling,accuracy,balanced_accuracy,macro_f1,weighted_f1,train_seconds
+XGBoost,"sample_weight=""balanced""",0.9999,0.99,0.9948,0.9999,109.5
+RandomForest,"class_weight=""balanced_subsample""",1.0,0.98,0.9878,1.0,312.1
+LogisticRegression,none,0.9531,0.8247,0.8511,0.9531,202.2

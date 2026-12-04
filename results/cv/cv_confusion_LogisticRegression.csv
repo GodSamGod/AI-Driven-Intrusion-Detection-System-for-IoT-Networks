@@ -1,0 +1,6 @@
+,pred_DDoS,pred_DoS,pred_Normal,pred_Reconnaissance,pred_Theft
+true_DDoS,1842173,83928,2,521,0
+true_DoS,67971,1582165,20,104,0
+true_Normal,0,12,423,42,0
+true_Reconnaissance,1381,236,17,89433,15
+true_Theft,1,9,0,10,59

@@ -1,0 +1,22 @@
+# Files git leaves out of the repository.
+
+# The Bot-IoT data. Far too large for GitHub (files over 100 MB are rejected),
+# and the dataset is UNSW's to share. The README says where to download it.
+UNSW_2018_IoT_Botnet_Full5pc_*.csv
+botiot_clean.csv
+
+# Large outputs that the scripts recreate
+results/imbalance/balanced_training_set.csv
+results/imbalance/predictions_*.npz
+V1_Archive/results/balanced_training_set.csv
+
+# Python's cache of compiled scripts (rebuilt automatically)
+__pycache__/
+*.pyc
+
+# Editor and system files
+.vscode/
+.idea/
+desktop.ini
+Thumbs.db
+.DS_Store

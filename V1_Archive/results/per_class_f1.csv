@@ -1,0 +1,6 @@
+class,LogisticRegression,RandomForest,XGBoost
+DDoS,0.943,1.0,1.0
+DoS,0.936,1.0,1.0
+Normal,0.839,0.952,0.948
+Reconnaissance,0.981,0.999,0.999
+Theft,0.327,0.857,0.829
